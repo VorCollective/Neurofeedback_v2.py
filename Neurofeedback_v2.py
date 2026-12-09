@@ -16,6 +16,22 @@ import threading
 import time
 from collections import deque
 
+# Interestingly building a very ambitious app
+# Now I need to develop some hardware to read a human brain in real time!
+
+# Vamos!
+
+@st.cache_resource
+def load_models():
+    return (
+        joblib.load("rf_model.pkl"),
+        joblib.load("xgb_model.pkl"),
+        load_model("eegnet_model.h5"),
+    )
+
+rf, xgb_clf, eegnet = load_models()
+
+
 # Robust pylsl import (works across pylsl builds)
 try:
     import pylsl
