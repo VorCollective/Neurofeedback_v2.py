@@ -1,0 +1,12 @@
+streamlit
+numpy
+pandas
+matplotlib
+joblib
+tensorflow
+scipy
+mne
+Pillow
+PyMuPDF
+pylsl
+xgboost
