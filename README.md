@@ -1,9 +1,7 @@
-# Neurofeedback script snapshot
+# Legacy Neurofeedback script snapshot
 
+> **This repository is an archival source snapshot, not the maintained application.** For current code, local setup instructions, model-file requirements, and project documentation, use the [NeuroFeedback AI Learning Platform](https://github.com/VorCollective/NeuroFeedbackAi_Learning_Platform).
 
+Start with its [README and setup instructions](https://github.com/VorCollective/NeuroFeedbackAi_Learning_Platform#run-locally), review [model files and availability](https://github.com/VorCollective/NeuroFeedbackAi_Learning_Platform#model-files), or open the maintained [`Neurofeedback_v2.py`](https://github.com/VorCollective/NeuroFeedbackAi_Learning_Platform/blob/main/Neurofeedback_v2.py).
 
-This repository contains a standalone copy of `Neurofeedback_v2.py` and its dependency list. It does not include the model files required by the script, so it is not self-contained for running the application.
-
-
-
-For the current project documentation, model artifacts, and local setup instructions, see the [Neurofeedback AI Learning Platform repository](https://github.com/VorCollective/NeuroFeedbackAi_Learning_Platform).
+This snapshot's script expects local `rf_model.pkl`, `xgb_model.pkl`, and `eegnet_model.h5` files in its working directory; those model artifacts are not included here. Running it also requires the Python packages listed in [`requirements.txt`](requirements.txt), and live Muse input additionally depends on a compatible Lab Streaming Layer (LSL) stream and runtime. Use the maintained repository for accurate model acquisition and setup guidance rather than treating this snapshot as a self-contained install.

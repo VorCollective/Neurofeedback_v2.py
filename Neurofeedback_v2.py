@@ -52,11 +52,6 @@ if resolve_fn is None:
 # --- Global class names ---
 class_names = ["Focused", "Distracted", "Fatigued", "Stressed", "Other"]
 
-# --- Load models (files available in working Dir) ---
-rf = joblib.load("rf_model.pkl")
-xgb_clf = joblib.load("xgb_model.pkl")
-eegnet = load_model("eegnet_model.h5")
-
 # --- Session state initialization ---
 if "timeline" not in st.session_state:
     st.session_state.timeline = []
